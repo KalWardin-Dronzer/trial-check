@@ -1,0 +1,32 @@
+{"pmid": "29658856", "trial": "KEYNOTE-189", "claim": "Adding pembrolizumab to chemotherapy raised 12-month overall survival from 49.4% to 69.2%.", "label": "supported", "error": null}
+{"pmid": "29658856", "trial": "KEYNOTE-189", "claim": "Median progression-free survival was 8.8 months with the pembrolizumab combination and 4.9 months with placebo plus chemotherapy.", "label": "supported", "error": null}
+{"pmid": "29658856", "trial": "KEYNOTE-189", "claim": "Median overall survival was 8.8 months with the pembrolizumab combination and 4.9 months with placebo plus chemotherapy.", "label": "unsupported", "error": "outcome"}
+{"pmid": "29658856", "trial": "KEYNOTE-189", "claim": "At 12 months, 79.2% of patients in the pembrolizumab combination group were alive.", "label": "unsupported", "error": "number"}
+{"pmid": "27718847", "trial": "KEYNOTE-024", "claim": "Response rates were 44.8% with pembrolizumab and 27.8% with chemotherapy.", "label": "supported", "error": null}
+{"pmid": "27718847", "trial": "KEYNOTE-024", "claim": "Treatment-related adverse events of grade 3, 4 or 5 occurred in 53.3% of patients given chemotherapy.", "label": "supported", "error": null}
+{"pmid": "27718847", "trial": "KEYNOTE-024", "claim": "Treatment-related adverse events of grade 3, 4 or 5 occurred in 53.3% of patients given pembrolizumab.", "label": "unsupported", "error": "group"}
+{"pmid": "27718847", "trial": "KEYNOTE-024", "claim": "The hazard ratio for death was 0.50 with pembrolizumab.", "label": "unsupported", "error": "outcome"}
+{"pmid": "28885881", "trial": "PACIFIC", "claim": "The 18-month progression-free survival rate was 44.2% with durvalumab.", "label": "supported", "error": null}
+{"pmid": "28885881", "trial": "PACIFIC", "claim": "The median time to death or distant metastasis was 14.6 months in the placebo group.", "label": "supported", "error": null}
+{"pmid": "28885881", "trial": "PACIFIC", "claim": "Median progression-free survival was 5.6 months with durvalumab and 16.8 months with placebo.", "label": "unsupported", "error": "group"}
+{"pmid": "28885881", "trial": "PACIFIC", "claim": "Durvalumab significantly improved overall survival.", "label": "unsupported", "error": "overclaim"}
+{"pmid": "33882206", "trial": "ASCENT", "claim": "Median overall survival was 12.1 months with sacituzumab govitecan and 6.7 months with chemotherapy.", "label": "supported", "error": null}
+{"pmid": "33882206", "trial": "ASCENT", "claim": "Neutropenia of grade 3 or higher was more common with sacituzumab govitecan, at 51% against 33% with chemotherapy.", "label": "supported", "error": null}
+{"pmid": "33882206", "trial": "ASCENT", "claim": "Sacituzumab govitecan extended median progression-free survival to 12.1 months.", "label": "unsupported", "error": "outcome"}
+{"pmid": "33882206", "trial": "ASCENT", "claim": "An objective response was seen in 53% of patients given sacituzumab govitecan.", "label": "unsupported", "error": "number"}
+{"pmid": "31157963", "trial": "POLO", "claim": "Olaparib showed no overall survival benefit at the interim analysis.", "label": "supported", "error": null}
+{"pmid": "31157963", "trial": "POLO", "claim": "Median progression-free survival was 7.4 months with maintenance olaparib.", "label": "supported", "error": null}
+{"pmid": "31157963", "trial": "POLO", "claim": "Maintenance olaparib helped patients live longer, with a median overall survival of 18.9 months against 18.1 months with placebo.", "label": "unsupported", "error": "overclaim"}
+{"pmid": "31157963", "trial": "POLO", "claim": "Adverse events of grade 3 or higher occurred in 40% of the placebo group and 23% of the olaparib group.", "label": "unsupported", "error": "group"}
+{"pmid": "21561347", "trial": "PRODIGE 4", "claim": "Median overall survival was 11.1 months with FOLFIRINOX and 6.8 months with gemcitabine.", "label": "supported", "error": null}
+{"pmid": "21561347", "trial": "PRODIGE 4", "claim": "At 6 months, quality of life had definitively worsened in 66% of patients on gemcitabine.", "label": "supported", "error": null}
+{"pmid": "21561347", "trial": "PRODIGE 4", "claim": "The objective response rate was 31.6% with gemcitabine.", "label": "unsupported", "error": "group"}
+{"pmid": "21561347", "trial": "PRODIGE 4", "claim": "The hazard ratio for death was 0.47 with FOLFIRINOX.", "label": "unsupported", "error": "outcome"}
+{"pmid": "34161051", "trial": "VISION", "claim": "The hazard ratio for death was 0.62 with 177Lu-PSMA-617 plus standard care.", "label": "supported", "error": null}
+{"pmid": "34161051", "trial": "VISION", "claim": "Median imaging-based progression-free survival was 8.7 months with 177Lu-PSMA-617 plus standard care and 3.4 months with standard care alone.", "label": "supported", "error": null}
+{"pmid": "34161051", "trial": "VISION", "claim": "Median overall survival rose to 18.3 months with 177Lu-PSMA-617.", "label": "unsupported", "error": "number"}
+{"pmid": "34161051", "trial": "VISION", "claim": "177Lu-PSMA-617 caused fewer adverse events of grade 3 or above than standard care alone.", "label": "unsupported", "error": "overclaim"}
+{"pmid": "35403841", "trial": "CheckMate 816", "claim": "A pathological complete response was seen in 24.0% of patients given nivolumab plus chemotherapy.", "label": "supported", "error": null}
+{"pmid": "35403841", "trial": "CheckMate 816", "claim": "At the first interim analysis, the difference in deaths was not statistically significant.", "label": "supported", "error": null}
+{"pmid": "35403841", "trial": "CheckMate 816", "claim": "Nivolumab plus chemotherapy significantly reduced the risk of death, with a hazard ratio of 0.57.", "label": "unsupported", "error": "overclaim"}
+{"pmid": "35403841", "trial": "CheckMate 816", "claim": "Median event-free survival was 36.1 months with nivolumab plus chemotherapy.", "label": "unsupported", "error": "number"}
